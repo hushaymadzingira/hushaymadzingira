@@ -5,7 +5,7 @@ Computer Science student at the University of Southern Mississippi focused on so
 ## What I'm Building
 
 - [AI Lead Priority & Service Request Classifier](https://github.com/hushaymadzingira/ai-lead-classifier) — reproducible text-classification pipelines in scikit-learn and PyTorch, with evaluation, tests, and responsible-AI documentation.
-- **Hattiesburg Local AI Lead Receptionist** — a Next.js and TypeScript prototype for deterministic lead qualification, scheduling, safety escalation, and future provider integrations.
+- [Hattiesburg Local AI Lead Receptionist](https://github.com/hushaymadzingira/hattiesburg-ai-receptionist) — a Next.js and TypeScript prototype for deterministic lead qualification, scheduling, safety escalation, and future provider integrations.
 - [Cost of Attendance Calculator](https://github.com/hushaymadzingira/coa-python-prototype) — a Python and Streamlit prototype for comparing attendance costs, financial aid, and estimated student balances.
 
 ## Technical Focus
